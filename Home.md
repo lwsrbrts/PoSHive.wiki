@@ -4,27 +4,25 @@ A lot of this content is currently the same as the README.md on the project main
 
 I've listed the methods and properties of the class below. Click the link to see more detail and how to use the method in a script or from the command line.
 
+**I've not created all of the content yet so you may get some 404s!**
+
 ## Methods
-* [CancelBoostMode](CancelBoostMode-Method)            Method     string CancelBoostMode()
-* CancelHolidayMode          Method     string CancelHolidayMode()
-* Equals                     Method     bool Equals(System.Object obj)
-* GetClimate                 Method     psobject GetClimate()
-* GetHashCode                Method     int GetHashCode()
-* GetHolidayMode             Method     string GetHolidayMode()
-* GetTemperature             Method     psobject GetTemperature(bool FormattedValue)
-* GetType                    Method     type GetType()
-* GetUser                    Method     psobject GetUser()
-* GetWeather                 Method     psobject GetWeather(), psobject GetWeather(string Postcode)
-* GetWeatherTemperature      Method     int GetWeatherTemperature()
-* Login                      Method     void Login()
-* Logout                     Method     psobject Logout()
-* SaveHeatingScheduleToFile  Method     void SaveHeatingScheduleToFile(System.IO.DirectoryInfo DirectoryPath)
-* SetBoostMode               Method     psobject SetBoostMode(BoostTime Duration)
-* SetHeatingMode             Method     psobject SetHeatingMode(HeatingMode Mode)
-* SetHeatingScheduleFromFile Method     string SetHeatingScheduleFromFile(System.IO.FileInfo FilePath)
-* SetHolidayMode             Method     string SetHolidayMode(datetime StartDateTime, datetime EndDateTime, int Temperature)
-* SetTemperature             Method     psobject SetTemperature(double targetTemperature)
-* ToString                   Method     string ToString()
+* [CancelBoostMode](CancelBoostMode-Method) `string CancelBoostMode()`
+* [CancelHolidayMode](CancelHolidayMode-Method) `string CancelHolidayMode()`
+* [GetClimate](GetClimate-Method) `psobject GetClimate()`
+* [GetHolidayMode](GetHolidayMode-Method) `string GetHolidayMode()`
+* [GetTemperature](GetTemperature-Method) `psobject GetTemperature(bool FormattedValue)`
+* [GetUser](GetUser-Method) `psobject GetUser()`
+* [GetWeather](GetWeather-Method) `psobject GetWeather(), psobject GetWeather(string Postcode)`
+* [GetWeatherTemperature](GetWeatherTemperature-Method) `int GetWeatherTemperature()`
+* [Login](Login-Method) `void Login()`
+* [Logout](Logout-Method) `psobject Logout()`
+* [SaveHeatingScheduleToFile](SaveHeatingScheduleToFile-Method) `void SaveHeatingScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
+* [SetBoostMode](SetBoostMode-Method) `psobject SetBoostMode(BoostTime Duration)`
+* [SetHeatingMode](SetHeatingMode-Method) `psobject SetHeatingMode(HeatingMode Mode)`
+* [SetHeatingScheduleFromFile](SetHeatingScheduleFromFile-Method) `string SetHeatingScheduleFromFile(System.IO.FileInfo FilePath)`
+* [SetHolidayMode](SetHolidayMode-Method) `string SetHolidayMode(datetime StartDateTime, datetime EndDateTime, int Temperature)`
+* [SetTemperature](SetTemperature-Method) `psobject SetTemperature(double targetTemperature)`
 
 ## Properties
 * ApiSessionId               Property   string ApiSessionId {get;set;}

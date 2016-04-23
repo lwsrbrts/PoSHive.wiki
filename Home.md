@@ -5,7 +5,7 @@ A lot of this content is currently the same as the README.md on the project main
 I've listed the methods and properties of the class below. Click the link to see more detail and how to use the method in a script or from the command line.
 
 ## Methods
-* CancelBoostMode            Method     string CancelBoostMode()
+* [CancelBoostMode](CancelBoostMode-Method)            Method     string CancelBoostMode()
 * CancelHolidayMode          Method     string CancelHolidayMode()
 * Equals                     Method     bool Equals(System.Object obj)
 * GetClimate                 Method     psobject GetClimate()

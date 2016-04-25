@@ -2,9 +2,14 @@
 
 A lot of this content is currently the same as the README.md on the project main page. I will continue to use that as the primary place to advise of additional functionality and basic usage but will use the Wiki to add a little more detail as to what the methods do, their syntax and why I've implemented them.
 
-I've listed the methods and properties of the class below. Click the link to see more detail and how to use the method in a script or from the command line.
+I've listed the methods and properties of the class below. Click the links to see more detail and how to use the methods in a script or from the command line.
 
-**I've not created all of the content yet so you may get some 404s!**
+## Installing PoSHive
+You can install PoSHive from the PowerShell Gallery **_or_** you can download it from the releases page.
+```powershell
+# Install from the PowerShell Gallery in PowerShell 5.0
+Install-Module -Name PoSHive
+```
 
 ## Methods
 * [CancelBoostMode](CancelBoostMode-Method) `string CancelBoostMode()`
@@ -25,9 +30,9 @@ I've listed the methods and properties of the class below. Click the link to see
 * [SetTemperature](SetTemperature-Method) `psobject SetTemperature(double targetTemperature)`
 
 ## Properties
-* ApiSessionId               Property   string ApiSessionId {get;set;}
-* ApiUrl                     Property   uri ApiUrl {get;set;}
-* Nodes                      Property   psobject Nodes {get;set;}
-* Password                   Property   string Password {get;set;}
-* User                       Property   psobject User {get;set;}
-* Username                   Property   string Username {get;set;}
+* [ApiSessionId](ApiSessionId-Property) `string`
+* [ApiUrl](ApiUrl-Property) `uri`
+* [Nodes](Nodes-Property) `psobject`
+* [Password](Password-Property) `string`
+* [User](User-Property) `psobject`
+* [Username](Username-Property) `string`

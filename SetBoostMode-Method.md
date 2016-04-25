@@ -16,6 +16,7 @@ This method accepts a [BoostTime] enum value of
  * FOUR
  * FIVE
  * SIX
+
 These values define the time period in hours that the boost is active for.
 
 ## Return

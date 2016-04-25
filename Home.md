@@ -24,6 +24,7 @@ Install-Module -Name PoSHive
 * [Logout](Logout-Method) `psobject Logout()`
 * [SaveHeatingScheduleToFile](SaveHeatingScheduleToFile-Method) `void SaveHeatingScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
 * [SetBoostMode](SetBoostMode-Method) `psobject SetBoostMode(BoostTime Duration)`
+* [SetHeatingAdvance](SetHeatingAdvance-Method) `string SetHeatingAdvance()`
 * [SetHeatingMode](SetHeatingMode-Method) `psobject SetHeatingMode(HeatingMode Mode)`
 * [SetHeatingScheduleFromFile](SetHeatingScheduleFromFile-Method) `string SetHeatingScheduleFromFile(System.IO.FileInfo FilePath)`
 * [SetHolidayMode](SetHolidayMode-Method) `string SetHolidayMode(datetime StartDateTime, datetime EndDateTime, int Temperature)`

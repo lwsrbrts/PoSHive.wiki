@@ -10,7 +10,7 @@ The purpose of this method is to enable saving of schedules such that they can b
 You must be successfully logged in to use this method.
 
 ## Parameters
-This method accepts a directory path parameter such as `C:\Users\lroberts\Desktop\` - this defines the location where the JSON file containing the heating schedule is to be saved.
+This method accepts a directory path parameter such as `C:\Users\lroberts\Desktop\` - this defines the location where the JSON file containing the heating schedule is to be saved. You cannot define the name of the file to save, this is generated automatically as outlined above.
 
 ## Return
 This method returns nothing.

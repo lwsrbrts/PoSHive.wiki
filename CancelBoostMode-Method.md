@@ -1,8 +1,10 @@
 # CancelBoostMode()
-If the current heating mode is set to BOOST, turn it off. This reverts the system to its previous configuration using the previousConfiguration value stored for the Thermostat when BOOST was activated.
+If the current heating mode is set to BOOST, turn it off. This reverts the system to its previous configuration using the previous configuration value stored for the Thermostat when BOOST was activated.
+The method additionally supports cancelling BOOST for a specific zone in a multi-zone system.
 
-##Syntax
+## Syntax
 `string CancelBoostMode()`
+`string CancelBoostMode(string ZoneName)`
 
 ## State
 You must be successfully logged in to use this method.
@@ -31,6 +33,22 @@ $Hive = [Hive]::new($HiveUsername, $HivePassword)
 $Hive.Login()
 
 $Hive.CancelBoostMode()
+
+$Hive.Logout()
+```
+
+In the following example, I import the class, set up username and password variables, instantiate the class, log in, cancel boost mode for the `FirstFloor` heating zone and finally, log out.
+```powershell
+Import-Module D:\PoSHive\PoSHive.ps1 -ErrorAction Stop
+
+$HiveUsername = 'user@domain.com'
+$HivePassword = 'myhivewebsitepassword'
+
+$Hive = [Hive]::new($HiveUsername, $HivePassword)
+
+$Hive.Login()
+
+$Hive.CancelBoostMode('FirstFloor')
 
 $Hive.Logout()
 ```

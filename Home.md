@@ -29,11 +29,17 @@ Install-Module -Name PoSHive
 * [SetHeatingScheduleFromFile](SetHeatingScheduleFromFile-Method) `string SetHeatingScheduleFromFile(System.IO.FileInfo FilePath)`
 * [SetHolidayMode](SetHolidayMode-Method) `string SetHolidayMode(datetime StartDateTime, datetime EndDateTime, int Temperature)`
 * [SetTemperature](SetTemperature-Method) `psobject SetTemperature(double targetTemperature)`
+* [CancelHotWaterBoostMode](CancelHotWaterBoostMode-Method) `string CancelHotWaterBoostMode()`
+* [SetHotWaterBoostMode](SetHotWaterBoostMode-Method) `psobject SetHotWaterBoostMode(BoostTime Duration)`
+* [SetHotWaterMode](SetHotWaterMode-Method) `psobject SetHotWaterMode(HeatingMode Mode)`
+* [SetHotWaterScheduleFromFile](SetHotWaterScheduleFromFile-Method) `string SetHotWaterScheduleFromFile(System.IO.FileInfo FilePath)`
+* [SaveHotWaterScheduleToFile]() `void SaveHotWaterScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
+
 
 ## Properties
 * [ApiSessionId](ApiSessionId-Property) `string`
 * [ApiUrl](ApiUrl-Property) `uri`
 * [Nodes](Nodes-Property) `psobject`
-* [Password](Password-Property) `string`
+* [Password](Password-Property) `securestring`
 * [User](User-Property) `psobject`
 * [Username](Username-Property) `string`

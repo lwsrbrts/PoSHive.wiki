@@ -1,7 +1,7 @@
 # Login()
 Logs the user in using the username and password passed to the class object during instantiation. Obtains an ApiSessionId which is stored in the `$h.ApiSessionId` property and used on all subsequent requests as an authorisation token.
 
-##Syntax
+## Syntax
 `void Login()`
 
 ## State

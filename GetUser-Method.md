@@ -1,7 +1,7 @@
 # GetUser()
 Gets the current user's profile information. This method is executed **_only once_** during login and stored in the `$h.User` class property. The data remains static throughout a PoSHive session. It is recommended to use the `$h.User` property instead of this method but it is left available should you wish to refresh the profile data during a PoSHive session.
 
-##Syntax
+## Syntax
 `psobject GetUser()`
 
 ## State

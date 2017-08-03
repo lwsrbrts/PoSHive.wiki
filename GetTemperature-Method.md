@@ -2,7 +2,7 @@
 Gets information about the current temperature reported by the primary (first selected) thermostat.
 The method additionally supports multi-zone by providing the name of the zone.
 
-##Syntax
+## Syntax
 `psobject GetTemperature([bool] $FormattedValue)`
 `psobject GetTemperature([string] ZoneName, [bool] $FormattedValue)`
 

@@ -1,7 +1,7 @@
 # CancelHolidayMode()
 Cancels a currently scheduled holiday mode configuration.
 
-##Syntax
+## Syntax
 `string CancelHolidayMode()`
 
 ## State

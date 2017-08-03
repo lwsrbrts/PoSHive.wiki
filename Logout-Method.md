@@ -1,7 +1,7 @@
 # Logout()
 Logs the user out of the API and deletes the `$h.ApiSessionId` class property.
 
-##Syntax
+## Syntax
 `psobject Logout()`
 
 ## State

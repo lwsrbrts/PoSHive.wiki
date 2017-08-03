@@ -3,7 +3,7 @@ Saves the current hot water schedule as defined in the users' profile to a JSON 
 
 The purpose of this method is to enable saving of schedules such that they can be quickly restored or re-used on an annual basis instead of altering the schedule on the Hive website manually every few months.
 
-##Syntax
+## Syntax
 `void SaveHotWaterScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
 
 ## State

@@ -5,7 +5,7 @@ This method supports multi-zone systems.
 
 The purpose of this method is to enable saving of schedules such that they can be quickly restored or re-used on an annual basis instead of altering the schedule on the Hive website manually every few months.
 
-##Syntax
+## Syntax
 `void SaveHeatingScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
 `void SaveHeatingScheduleToFile(string ZoneName, System.IO.DirectoryInfo DirectoryPath)`
 

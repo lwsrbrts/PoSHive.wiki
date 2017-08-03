@@ -1,7 +1,7 @@
 # GetWeatherTemperature()
 Gets the current outdoor temperature of the users' profile postcode location. This method is essentially an extension of the `GetWeather()` method to return only an `[int]` value indicating the outdoor temperature in °C.
 
-##Syntax
+## Syntax
 `psobject GetWeatherTemperature()`
 
 ## State

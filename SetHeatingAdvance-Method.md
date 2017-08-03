@@ -3,8 +3,11 @@ Advances the heating system to the next event in the heating schedule. If there 
 
 The heating system must be in SCHEDULE mode.
 
-##Syntax
+This method supports multi-zone systems.
+
+## Syntax
 `string SetHeatingAdvance()`
+`string SetHeatingAdvance([string] $ZoneName)`
 
 ## State
 You must be successfully logged in to use this method and the heating system must be in SCHEDULE mode.
@@ -33,6 +36,22 @@ $Hive = [Hive]::new($HiveUsername, $HivePassword)
 $Hive.Login()
 
 $Hive.SetHeatingAdvance()
+
+$Hive.Logout()
+```
+
+In the following example, I import the class, set up username and password variables, instantiate the class, log in, advance the heating to the next event in the schedule for the `FirstFloor` zone and finally, log out.
+```powershell
+Import-Module -Name PoSHive
+
+$HiveUsername = 'user@domain.com'
+$HivePassword = 'myhivewebsitepassword'
+
+$Hive = [Hive]::new($HiveUsername, $HivePassword)
+
+$Hive.Login()
+
+$Hive.SetHeatingAdvance('FirstFloor')
 
 $Hive.Logout()
 ```

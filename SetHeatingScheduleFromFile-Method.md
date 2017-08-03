@@ -3,8 +3,11 @@ Upload a heating schedule from a previously saved file. The method will parse th
 
 This method is provided to simplify the process of altering schedules as the seasons change throughout the year to avoid the need to change the schedule manually every few months. Alterations to your schedule can be made on the Hive website and saved to a file using the `SaveHeatingScheduleToFile()` method. The saved schedule file is a JSON formatted text file which can be manually edited if required and uploaded as desired, such as in Autumn or Winter.
 
+This method supports multi-zone systems.
+
 ## Syntax
 `string SetHeatingScheduleFromFile([System.IO.FileInfo] $FilePath)`
+`string SetHeatingScheduleFromFile([string] $ZoneName, [System.IO.FileInfo] $FilePath)`
 
 ## State
 You must be successfully logged in to use this method.
@@ -32,6 +35,22 @@ $Hive = [Hive]::new($HiveUsername, $HivePassword)
 $Hive.Login()
 
 $Hive.SetHeatingScheduleFromFile('D:\Temp\winter-schedule.json')
+
+$Hive.Logout()
+```
+
+In the following example, I import the class, set up username and password variables, instantiate the class, log in, upload the JSON heating schedule file `winter-schedule.json` to the `FirstFloor` zone and finally, log out.
+```powershell
+Import-Module PoSHive -ErrorAction Stop
+
+$HiveUsername = 'user@domain.com'
+$HivePassword = 'myhivewebsitepassword'
+
+$Hive = [Hive]::new($HiveUsername, $HivePassword)
+
+$Hive.Login()
+
+$Hive.SetHeatingScheduleFromFile('FirstFloor', 'D:\Temp\winter-schedule.json')
 
 $Hive.Logout()
 ```

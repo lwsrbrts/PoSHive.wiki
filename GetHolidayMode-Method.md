@@ -1,7 +1,7 @@
 # GetHolidayMode()
 Gets information about the currently scheduled holiday mode configuration or advises that it is not enabled.
 
-##Syntax
+## Syntax
 `string GetHolidayMode()`
 
 ## State

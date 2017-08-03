@@ -5,7 +5,7 @@ Turns on holiday mode at the set temperature for the defined dates.
 
 The dates provided must be in the future. The end date time must be after the start date time. You will receive a warning if you set a temperature of 15°C or above.
 
-##Syntax
+## Syntax
 `string SetHolidayMode([datetime] $StartDateTime, [datetime] $EndDateTime, [int] $Temperature)`
 
 ## State

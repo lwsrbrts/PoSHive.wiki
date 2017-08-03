@@ -1,8 +1,11 @@
 # SetTemperature([double] $targetTemperature)
 Sets the temperature of the heating system to the provided value. The value provided can be a whole number or a decimal value. Any decimal values are always rounded to the nearest half degree; 21.8 is rounded to 22, 21.3 is rounded to 21.5.
 
-##Syntax
+This method supports multi-zone systems.
+
+## Syntax
 `psobject SetTemperature([double] $targetTemperature)`
+`psobject SetTemperature([string] $ZoneName, [double] $targetTemperature)`
 
 ## State
 You must be successfully logged in to use this method.
@@ -33,6 +36,22 @@ $Hive = [Hive]::new($HiveUsername, $HivePassword)
 $Hive.Login()
 
 $Hive.SetTemperature(21.5)
+
+$Hive.Logout()
+```
+
+In the following example, I import the class, set up username and password variables, instantiate the class, log in, set the temperature of the thermostat to 21.5°C for the `FirstFloor` zone and finally, log out.
+```powershell
+Import-Module -Name PoSHive
+
+$HiveUsername = 'user@domain.com'
+$HivePassword = 'myhivewebsitepassword'
+
+$Hive = [Hive]::new($HiveUsername, $HivePassword)
+
+$Hive.Login()
+
+$Hive.SetTemperature('FirstFloor', 21.5)
 
 $Hive.Logout()
 ```

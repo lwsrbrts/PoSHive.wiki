@@ -1,7 +1,7 @@
 # GetWeather()
 Gets the simplified weather data used by the Hive website for the user's profile postcode location. An overload is available for this method allowing you to provide a `[string]` postcode to override the profile data postcode.
 
-##Syntax
+## Syntax
 `psobject GetWeather()`
 
 ## State

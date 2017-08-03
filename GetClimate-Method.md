@@ -3,7 +3,7 @@ Retrieves all current settings for devices in the Hive system associated with th
 
 This is a helper method only and used frequently throughout the class to ensure that the `$h.Nodes` property is kept fresh. Although you can use GetClimate() as you wish, I'd recommend instead using the `$h.Nodes` property as it will contain the same data.
 
-##Syntax
+## Syntax
 `psobject GetClimate()`
 
 ## State

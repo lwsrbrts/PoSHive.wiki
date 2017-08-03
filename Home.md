@@ -39,7 +39,9 @@ Install-Module -Name PoSHive
 ## Properties
 * [ApiSessionId](ApiSessionId-Property) `string`
 * [ApiUrl](ApiUrl-Property) `uri`
-* [Nodes](Nodes-Property) `psobject`
+* [Nodes](Nodes-Property) `psobject` - Deprecated
+* [Devices](Devices-Property) `psobject`
+* [Products](Products-Property) `psobject`
 * [Password](Password-Property) `securestring`
 * [User](User-Property) `psobject`
 * [Username](Username-Property) `string`

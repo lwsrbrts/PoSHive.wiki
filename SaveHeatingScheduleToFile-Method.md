@@ -1,10 +1,13 @@
 # SaveHeatingScheduleToFile(System.IO.DirectoryInfo DirectoryPath)
 Saves the current heating schedule as defined in the users' profile to a JSON formatted file. File naming is handled automatically by the method, creating a file with the name format `HiveSchedule-yyyyMMdd-HHmm.json`.
 
+This method supports multi-zone systems.
+
 The purpose of this method is to enable saving of schedules such that they can be quickly restored or re-used on an annual basis instead of altering the schedule on the Hive website manually every few months.
 
 ##Syntax
 `void SaveHeatingScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
+`void SaveHeatingScheduleToFile(string ZoneName, System.IO.DirectoryInfo DirectoryPath)`
 
 ## State
 You must be successfully logged in to use this method.
@@ -35,6 +38,22 @@ $Hive = [Hive]::new($HiveUsername, $HivePassword)
 $Hive.Login()
 
 $Hive.SaveHeatingScheduleToFile('D:\Temp\') # Returns nothing, a file is saved to D:\Temp\ called HiveSchedule-20160424-2252.json
+
+$Hive.Logout()
+```
+
+In the following example, I import the class, set up username and password variables, instantiate the class, log in, save the currently configured heating schedule for the `FirstFloor` zone to D:\Temp\ and finally, log out.
+```powershell
+Import-Module D:\PoSHive\PoSHive.ps1 -ErrorAction Stop
+
+$HiveUsername = 'user@domain.com'
+$HivePassword = 'myhivewebsitepassword'
+
+$Hive = [Hive]::new($HiveUsername, $HivePassword)
+
+$Hive.Login()
+
+$Hive.SaveHeatingScheduleToFile('FirstFloor', 'D:\Temp\') # Returns nothing, a file is saved to D:\Temp\ called HiveSchedule-20160424-2252.json
 
 $Hive.Logout()
 ```

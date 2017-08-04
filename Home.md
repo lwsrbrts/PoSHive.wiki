@@ -33,8 +33,9 @@ Install-Module -Name PoSHive
 * [SetHotWaterBoostMode](SetHotWaterBoostMode-Method) `psobject SetHotWaterBoostMode(BoostTime Duration)`
 * [SetHotWaterMode](SetHotWaterMode-Method) `psobject SetHotWaterMode(HeatingMode Mode)`
 * [SetHotWaterScheduleFromFile](SetHotWaterScheduleFromFile-Method) `string SetHotWaterScheduleFromFile(System.IO.FileInfo FilePath)`
-* [SaveHotWaterScheduleToFile]() `void SaveHotWaterScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
-
+* [SaveHotWaterScheduleToFile](SaveHotWaterScheduleToFile-Method) `void SaveHotWaterScheduleToFile(System.IO.DirectoryInfo DirectoryPath)`
+* [GetContactSensorState](GetContactSensorState-Method) `psobject GetContactSensorState(string SensorName, bool IncludeTodaysEvents)`
+* [GetMotionSensorState](GetMotionSensorState-Method) `psobject GetMotionSensorState(string SensorName, bool IncludeTodaysEvents)`
 
 ## Properties
 * [ApiSessionId](ApiSessionId-Property) `string`

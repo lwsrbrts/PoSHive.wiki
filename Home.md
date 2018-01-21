@@ -7,6 +7,7 @@ I've listed the methods and properties of the class below. Click the links to se
 ## Installing PoSHive
 
 You can install PoSHive from the PowerShell Gallery **_or_** you can download it from the releases page.
+
 ```powershell
 # Install from the PowerShell Gallery in PowerShell 5.0 or PowerShell Core 6.0
 Install-Module -Name PoSHive -Scope CurrentUser

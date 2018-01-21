@@ -87,7 +87,7 @@ $Hive.Logout()
 
 In the following example, I import the class, set up username and password variables, set up a time range with additional variables, instantiate the class, log in, create an HTML file containing the historical data for the time range and finally, log out.
 
-To see an example of the exported chart.[Click the link.](https://www.lewisroberts.com/HiveHeatingHistory-Main-20180101-20180121.htm) - note that the exported file does require Internet access since the drawing is done by Google Charts. Your data is embedded in the file.
+[Here is an example of the exported chart.](https://www.lewisroberts.com/HiveHeatingHistory-Main-20180101-20180121.htm) - note that the exported file requires Internet access to be viewed, since the drawing is done by Google Charts. Your data is embedded in the file. This is your data, it remains with Hive or in memory on your computer. Note that I'm not slapping some footer information on the file.
 
 ```powershell
 Import-Module PoSHive -ErrorAction Stop

@@ -10,7 +10,7 @@ You must be successfully logged in to use this method.
 ## Parameters
 This method accepts a `[bool]` value which is used as a switch that, when enabled, includes today's events in the response object.
 
-This method accepts a `[string]` value which is used to identify the name of sensor from which to retrieve state.
+This method accepts a `[string]` value which is used to identify the name of the sensor from which to retrieve state.
 
 ## Return
 This method returns a `[psobject]` value containing the current state of the contact sensor. The object changes depending on whether today's events were included in the request.

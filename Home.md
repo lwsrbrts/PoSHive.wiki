@@ -1,8 +1,8 @@
 # Welcome to the PoSHive wiki
 
-A lot of this content is currently the same as the README.md on the project main page. I will continue to use that as the primary place to advise of additional functionality and basic usage but will use the Wiki to add a little more detail as to what the methods do, their syntax and why I've implemented them.
+A lot of this content is currently the same as the README.md on the project main page however that is getting a little long to be able absorb easily and see what the methods are - you should still refer to that for the getting started type information. I'll use the Wiki to add a little more detail for the methods as to what they do, their syntax and why I've implemented them.
 
-I've listed the methods and properties of the class below. Click the links to see more detail and how to use the methods in a script or from the command line.
+I've listed the methods and properties of the class below. Click the links to see more detail and how to use the methods in a script or from the command line. In come cases, I may not have completed a page so feel free to ask me if you need more information and I'll get it sorted.
 
 ## Installing PoSHive
 
